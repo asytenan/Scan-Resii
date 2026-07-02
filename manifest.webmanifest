@@ -1,0 +1,1 @@
+{"name":"ResiScan — Scanner Paket","short_name":"ResiScan","description":"Pindai resi paket dan sinkronkan data ke Google Sheets.","start_url":"/","display":"standalone","background_color":"#07110e","theme_color":"#07110e","lang":"en","scope":"/","orientation":"portrait","icons":[{"src":"/resi-scan.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
